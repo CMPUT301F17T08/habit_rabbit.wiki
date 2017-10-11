@@ -1,10 +1,9 @@
-## Initial stage:
-- Storyboard/UI design
-- Database server
-- Database design
-- E-R diagram of database
-- UML diagram
-- Activity flow design
+#Language:
+##Nouns:
+- user
+- habit
+- geo locations
+
 
 ## Stage 1:
 - Prototype layout designs
