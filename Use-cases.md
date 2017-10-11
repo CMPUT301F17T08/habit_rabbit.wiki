@@ -3,48 +3,45 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-1</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ParticipantAddNewHabits</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participant(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Add a new habit successfully </td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the add button </td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User know what the habit will be added </td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The new habit is added and all other informations are stored </td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. System prompts a new window after user hited the add button
+                <br>2. User add the habit, title, reason, and date to start 
+                <br>3. User hit the save button after finish editing
+                <br>4. The system save the new habit.  </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">1.  The title or the start date is empty
+                <br>1.1 System ask user to enter the missed information 
+                <br>2. Reason or title too long
+                <br>2.1 System prompts user to shorten reason
+                <br>2.2 User complies
+                <br>2.3 System returns to step 2
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -66,8 +63,8 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>
-                <br>
+                <br>US 01.01.01
+                <br>US 01.06.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -78,6 +75,8 @@
     <td colspan="3">
   </tr>
 </table>
+
+
 
 <table>
   <tr>
