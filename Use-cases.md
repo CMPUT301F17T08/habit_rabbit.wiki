@@ -108,8 +108,8 @@
   <tr>
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. System displays all information requests 
-                <br>2. 
-                <br>3. 
+                <br>2. User selects to view the habit 
+                <br>3. System displays th habit and it's detail 
                 <br>4. 
                 <br>5. 
                 <br>6. 
@@ -117,7 +117,7 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
+    <td colspan="3">1.  No
                 <br>2. 
                 <br>3.   
                 <br>4. 
@@ -144,8 +144,9 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>
-                <br>
+                <br>US 01.02.01
+                <br>US 02.04.01
+                <br>US 04.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -156,6 +157,7 @@
     <td colspan="3">
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
