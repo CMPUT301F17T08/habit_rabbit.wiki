@@ -110,19 +110,11 @@
     <td colspan="3">1. System displays all information requests 
                 <br>2. User selects to view the habit 
                 <br>3. System displays th habit and it's detail 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+              </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  No
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -196,12 +188,7 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -272,11 +259,7 @@
   <tr>
     <td><b>Exceptions</b></td>
     <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+
   </tr>
   <tr>
     <td><b>Qualities</b></td>
