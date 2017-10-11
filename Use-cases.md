@@ -167,7 +167,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participating(Primary)</td>
+    <td colspan="3">Participant(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -238,39 +238,36 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-3</td>
+    <td>UC-4</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ParticipantDeleteAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participant(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User successfully delete a habit.</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the delete button.</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habit exist.</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habit is deleted and removed from the list.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. System prompts for confirmation from user 
+                <br>2. User confirms to delete 
+                <br>3. Habit is removed from list 
+              </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -292,7 +289,7 @@
   </tr>
   <tr>
     <td><b>Includes</b></td>
-    <td colspan="3">
+    <td colspan="3">UC-2 ParticipantViewAHabit
   </tr>
   <tr>
     <td><b>Extends</b></td>
@@ -301,8 +298,8 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>
-                <br>
+                <br>US 01.05.01 
+                <br>US 01.06.01 
   </tr>
   <tr>
     <td><b>Notes</b></td>
