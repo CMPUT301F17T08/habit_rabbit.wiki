@@ -91,7 +91,7 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User successfully view the habit he selected</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
@@ -161,17 +161,17 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-3</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ParticipantEditAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participating(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User successfully edit a habit</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
@@ -239,7 +239,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-3</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
