@@ -144,7 +144,7 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>US 01.02.01
+                <br>US 01.03.01
                 <br>US 02.04.01
                 <br>US 04.01.01
   </tr>
@@ -209,8 +209,8 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
-      <br>Hbait name must be unique
+    <td colspan="3"><br>Hbait name must be unique
+
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -316,7 +316,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-4</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
