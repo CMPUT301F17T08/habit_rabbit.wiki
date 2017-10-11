@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -39,12 +39,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -52,7 +52,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -82,7 +82,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -118,12 +118,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -131,7 +131,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -157,11 +157,10 @@
     <td colspan="3">
   </tr>
 </table>
-
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -197,12 +196,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -210,7 +209,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -235,10 +234,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -274,12 +274,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -287,7 +287,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -312,10 +312,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -351,12 +352,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -364,7 +365,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -389,10 +390,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -428,12 +430,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -441,7 +443,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -466,10 +468,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -505,12 +508,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -518,7 +521,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -543,10 +546,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -582,12 +586,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -595,7 +599,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -620,10 +624,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -659,12 +664,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -672,7 +677,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -697,10 +702,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -736,12 +742,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -749,7 +755,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -774,10 +780,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -813,12 +820,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -826,7 +833,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -851,10 +858,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -890,12 +898,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -903,7 +911,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -928,10 +936,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -967,12 +976,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -980,7 +989,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -1005,10 +1014,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -1044,12 +1054,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -1057,7 +1067,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
@@ -1082,10 +1092,11 @@
     <td><b>Open Issues</b></td>
     <td colspan="3">
   </tr>
-</table><table>
+</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -1121,12 +1132,12 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">2   
-                <br>2.1 
-                <br>4   
-                <br>4.1 
-                <br>4.2 
-                <br>4.3 
+    <td colspan="3">1.  
+                <br>2. 
+                <br>3.   
+                <br>4. 
+                <br>5. 
+                <br>6.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -1134,7 +1145,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Map API or map geo-location
+    <td colspan="3">
                 <br>
   </tr>
   <tr>
