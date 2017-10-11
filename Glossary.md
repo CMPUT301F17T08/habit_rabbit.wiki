@@ -1,6 +1,6 @@
 #Language:
 
-##Nouns:
+## Nouns:
 - user
 - habit
 - geo locations
