@@ -18,4 +18,9 @@ Extends
 Related Artifacts			
 Notes	"US 01.01.01
 US 01.06.01"		
-Open Issues			
+Open Issues		
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |	
