@@ -175,25 +175,24 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the edit button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habit user selected exists</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Habit information update successfully.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. System displays habit list 
+                <br>2. User selects the habit and hit Edit 
+                <br>3. System prompts User for changes 
+                <br>4. User enters changes to information and selects Save
+                <br>5. System returns to Step 1.
+ </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -210,7 +209,8 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Hbait name must be unique
+
                 <br>
   </tr>
   <tr>
@@ -224,8 +224,8 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>
-                <br>
+                <br>US 01.04.01 
+                <br>US 02.05.01 
   </tr>
   <tr>
     <td><b>Notes</b></td>
