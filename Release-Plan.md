@@ -12,8 +12,7 @@
 - Prototype database manager
 
 ## Stage 2:
-- Implement basic activities and flow:
-- Welcome screen: user login with username
+- Implement basic activities and activity flow
 - Habits:
     - US 01.01.01
     - US 01.03.01
