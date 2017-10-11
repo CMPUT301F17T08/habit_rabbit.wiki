@@ -1,1 +1,6 @@
-The release plan will be posted here as it is updated.
+## Initial stage:
+- Database server
+- Database design
+- E-R diagram of database
+- UML diagram
+- 
