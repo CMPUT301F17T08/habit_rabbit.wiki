@@ -209,9 +209,8 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">Hbait name must be unique
-
-                <br>
+    <td colspan="3">
+      <br>Hbait name must be unique
   </tr>
   <tr>
     <td><b>Includes</b></td>
