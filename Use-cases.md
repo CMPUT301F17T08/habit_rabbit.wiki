@@ -81,13 +81,13 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-2</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ParticipantViewAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participating(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -95,7 +95,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit View button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -103,11 +103,11 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">All open requests for User are displayed</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
+    <td colspan="3">1. System displays all information requests 
                 <br>2. 
                 <br>3. 
                 <br>4. 
