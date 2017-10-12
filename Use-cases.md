@@ -182,7 +182,7 @@
                 <br>2. User selects the habit and hit Edit 
                 <br>3. System prompts User for changes 
                 <br>4. User enters changes to information and selects Save
-                <br>5. System returns to Step 1.
+                <br>5. System returns to Step 1
  </td>
   </tr>
   <tr>
@@ -236,19 +236,19 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3">User successfully delete a habit.</td>
+    <td colspan="3">User successfully delete a habit</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the delete button.</td>
+    <td colspan="3">User hit the delete button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3">The habit exist.</td>
+    <td colspan="3">The habit exist</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3">The habit is deleted and removed from the list.</td>
+    <td colspan="3">The habit is deleted and removed from the list</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
@@ -307,11 +307,11 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3">User see his today Todo list successfully. </td>
+    <td colspan="3">User see his today Todo list successfully</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">Uer open the app and the first page successfully loaded. </td>
+    <td colspan="3">Uer open the app and the first page successfully loaded </td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -319,17 +319,17 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3">Display the Today todo list.</td>
+    <td colspan="3">Display the Today todo list</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. User open the app.
-                <br>2. System prompts the todo list.
+                <br>2. System prompts the todo list
               </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  User didn't enter any data before, no today todo list to show.
+    <td colspan="3">1.  User didn't enter any data before, no today todo list to show
 
   </tr>
   <tr>
@@ -377,11 +377,11 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3">User add a new habit event successflly.</td>
+    <td colspan="3">User add a new habit event successflly</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the add habit event button.</td>
+    <td colspan="3">User hit the add habit event button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -389,22 +389,22 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3">Add a new event successfully.</td>
+    <td colspan="3">Add a new event successfully</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. User hit the add event button.
-                <br>2. System prompts the window for user to enetr information. 
+    <td colspan="3">1. User hit the add event button
+                <br>2. System prompts the window for user to enetr information
                 <br>3. User enter the title, date comment(optimal) and photograph(optimal) for that event
-                <br>4. User hit save to save the event.
+                <br>4. User hit save to save the event
               </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
     <td colspan="3">1. User didn't enter the title or date
                 <br>1.1 System shows error and ask user to enter the title
-                <br>2. Comment too long.
-                <br>2.1 System prompts user to shorten reason.
+                <br>2. Comment too long
+                <br>2.1 System prompts user to shorten reason
                 <br>2.2 User complies
                 <br>2.3 System returns to step 2
                 <br>3. Photographic image is excess 65536 bytes
@@ -480,7 +480,7 @@
                 <br>2. User selects Edit
                 <br>3. System prompts User for changes
                 <br>4. User enters changes to information and selects Save
-                <br>5. System returns to Step 1.</td>
+                <br>5. System returns to Step 1</td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -530,31 +530,31 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3">Filt the history successfully.</td>
+    <td colspan="3">Filt the history successfully</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the Filter button.</td>
+    <td colspan="3">User hit the Filter button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3">There is some habit histories in the list.</td>
+    <td colspan="3">There is some habit histories in the list</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3">Display the filtered list.</td>
+    <td colspan="3">Display the filtered list</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. User hit the Filter button.
-                <br>2. User select the condition(by types or comment or location).
-                <br>3. System will filt the list based on the condition user selected. 
-                <br>4. Display the filtered list.
+    <td colspan="3">1. User hit the Filter button
+                <br>2. User select the condition(by types or comment or location)
+                <br>3. System will filt the list based on the condition user selected
+                <br>4. Display the filtered list
               </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1. The condition is not achievable. 
+    <td colspan="3">1. The condition is not achievable
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -801,315 +801,3 @@
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td><b>Use Case ID</b></td>
-    <td>UC-12</td>
-    <td><b>Use Case name</b></td>
-    <td>LimitPhotographicSize</td>
-  </tr>
-  <tr>
-    <td><b>Participating Actors</b></td>
-    <td colspan="3">Administator (primary)</td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td colspan="3">Successfully limit the size of photographic</td>
-  </tr>
-  <tr>
-    <td><b>Trigger</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Precondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
-  </tr>
-  <tr>
-    <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
-  </tr>
-  <tr>
-    <td><b>Qualities</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
-  </tr>
-  <tr>
-    <td><b>Includes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Extends</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Open Issues</b></td>
-    <td colspan="3">
-  </tr>
-</table>
-<table>
-  <tr>
-    <td><b>Use Case ID</b></td>
-    <td>UC-13</td>
-    <td><b>Use Case name</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Trigger</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Precondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
-  </tr>
-  <tr>
-    <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
-  </tr>
-  <tr>
-    <td><b>Qualities</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
-  </tr>
-  <tr>
-    <td><b>Includes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Extends</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Open Issues</b></td>
-    <td colspan="3">
-  </tr>
-</table>
-<table>
-  <tr>
-    <td><b>Use Case ID</b></td>
-    <td>UC-14</td>
-    <td><b>Use Case name</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Trigger</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Precondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
-  </tr>
-  <tr>
-    <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
-  </tr>
-  <tr>
-    <td><b>Qualities</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
-  </tr>
-  <tr>
-    <td><b>Includes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Extends</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Open Issues</b></td>
-    <td colspan="3">
-  </tr>
-</table>
-<table>
-  <tr>
-    <td><b>Use Case ID</b></td>
-    <td>UC-15</td>
-    <td><b>Use Case name</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Trigger</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Precondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
-  </tr>
-  <tr>
-    <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
-  </tr>
-  <tr>
-    <td><b>Qualities</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
-  </tr>
-  <tr>
-    <td><b>Includes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Extends</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Open Issues</b></td>
-    <td colspan="3">
-  </tr>
-</table>
