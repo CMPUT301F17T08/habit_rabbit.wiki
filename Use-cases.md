@@ -704,7 +704,6 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 05.03.01 
-
   </tr>
   <tr>
     <td><b>Notes</b></td>
