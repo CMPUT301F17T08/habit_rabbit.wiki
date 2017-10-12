@@ -49,7 +49,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Offline requests will be made once reconnected
                 <br>
   </tr>
   <tr>
@@ -64,6 +64,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.01.01
                 <br>US 01.06.01
+                <br>US 07.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -194,7 +195,9 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3"><br>Hbait name must be unique
+    <td colspan="3">1.Offline requests will be made once reconnected
+                <br>2. Hbait name must be unique
+
 
   </tr>
   <tr>
@@ -209,6 +212,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.04.01 
                 <br>US 02.05.01 
+                <br>US 07.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -264,7 +268,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Offline requests will be made once reconnected
                 <br>
   </tr>
   <tr>
@@ -279,6 +283,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.05.01 
                 <br>US 01.06.01 
+                <br>US 07.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -396,12 +401,16 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1. User didn't enter the title or date.
-                <br>1.1 System shows error and ask user to enter the title.
-                <br>2. Comment too long. 
+    <td colspan="3">1. User didn't enter the title or date
+                <br>1.1 System shows error and ask user to enter the title
+                <br>2. Comment too long.
                 <br>2.1 System prompts user to shorten reason.
-                <br>2.2 User complies.
-                <br>2.3 System returns to step 2.
+                <br>2.2 User complies
+                <br>2.3 System returns to step 2
+                <br>3. Photographic image is excess 65536 bytes
+                <br>3.1 System prompts user to reupload the image 
+                <br>3.2 User complies
+                <br>3.3 System returns to step 3
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -425,6 +434,8 @@
     <td colspan="3">US 02.01.01
                 <br>US 02.02.01
                 <br>US 02.03.01
+                <br>US 06.01.01
+
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -531,14 +542,14 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3">Display the filted list.</td>
+    <td colspan="3">Display the filtered list.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. User hit the Filter button.
-                <br>2. User select the condition(by types or comment).
+                <br>2. User select the condition(by types or comment or location).
                 <br>3. System will filt the list based on the condition user selected. 
-                <br>4. Display the filted list.
+                <br>4. Display the filtered list.
               </td>
   </tr>
   <tr>
@@ -566,6 +577,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3"> US 04.02.01
                 <br> US 04.03.01
+                <br> US 06.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -704,6 +716,7 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 05.03.01 
+                <br>US 06.03.01 
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -714,24 +727,25 @@
     <td colspan="3">
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-11</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>HighlightEvents</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User (primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habit event that meet the conditions are successfully highlighted</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the highlight button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -739,26 +753,21 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The events are highlighted</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. User hit the button
+                <br>2. System get the current location of the user
+                <br>3. System get all events of the person the user following 
+                <br>4. System collect all the events
+                <br>5. System display the list
+                 </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">1. The GPS function is disabled on user's phone 
+                
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -766,7 +775,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Map API or map-geolocation
                 <br>
   </tr>
   <tr>
@@ -779,9 +788,8 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3"> US 06.04.01
+
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -792,20 +800,21 @@
     <td colspan="3">
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-12</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>LimitPhotographicSize</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Administator (primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Successfully limit the size of photographic</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
