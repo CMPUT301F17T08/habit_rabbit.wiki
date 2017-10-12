@@ -457,7 +457,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">User (primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -600,7 +600,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">User send the request (primary), User get the request</td>
+    <td colspan="3">User send the request (Primary), User get the request</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -669,7 +669,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">User (primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -738,7 +738,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">User (primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
