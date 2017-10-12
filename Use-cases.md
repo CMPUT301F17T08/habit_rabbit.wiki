@@ -8,7 +8,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">User(Primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
