@@ -62,8 +62,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>US 01.01.01
+    <td colspan="3">US 01.01.01
                 <br>US 01.06.01
   </tr>
   <tr>
@@ -135,8 +134,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>US 01.03.01
+    <td colspan="3">US 01.03.01
                 <br>US 02.04.01
                 <br>US 04.01.01
   </tr>
@@ -209,8 +207,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>US 01.04.01 
+    <td colspan="3">US 01.04.01 
                 <br>US 02.05.01 
   </tr>
   <tr>
@@ -280,8 +277,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>US 01.05.01 
+    <td colspan="3">US 01.05.01 
                 <br>US 01.06.01 
   </tr>
   <tr>
