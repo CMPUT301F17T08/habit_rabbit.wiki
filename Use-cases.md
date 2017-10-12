@@ -506,7 +506,7 @@
   </tr>
 </table>
 
-</table>
+<table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-8</td>
