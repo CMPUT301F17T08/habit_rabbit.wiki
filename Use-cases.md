@@ -583,46 +583,37 @@
     <td><b>Use Case ID</b></td>
     <td>UC-9</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>SendFollowRequest</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User send the request (primary), User get the request</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The request is accepted/denied</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User send the request</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User agrees with terms of existing request and selects it</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Ride request status is changed to pending</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. System changes the request status to pending 
+                <br>2. System sends the other user acceptance notification
+                 </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -630,7 +621,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Offline acceptances will be sent once reconnected
                 <br>
   </tr>
   <tr>
@@ -643,9 +634,8 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3"> US 05.01.01
+                <br> US 05.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -653,7 +643,7 @@
   </tr>
   <tr>
     <td><b>Open Issues</b></td>
-    <td colspan="3">
+    <td colspan="3">Notification bar may be extra work. Consider notifications in-app
   </tr>
 </table>
 <table>
