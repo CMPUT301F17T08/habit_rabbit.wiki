@@ -511,46 +511,39 @@
     <td><b>Use Case ID</b></td>
     <td>UC-8</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>FilterTheHistory</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Filt the history successfully.</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the Filter button.</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">There is some habit histories in the list.</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Display the filted list.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. User hit the Filter button.
+                <br>2. User select the condition.
+                <br>3. System will filt the list based on the condition user selected. 
+                <br>4. Display the filted list.
+              </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">1. The condition is not achievable. 
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -571,9 +564,8 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3"> US 04.02.01
+                <br> US 04.03.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
