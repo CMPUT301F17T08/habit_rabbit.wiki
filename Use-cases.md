@@ -358,51 +358,50 @@
     <td colspan="3">
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-6</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>AddHabitEvent</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participant(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User add a new habit event successflly.</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User hit the add habit event button.</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Have done a habit as planned </td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Add a new event successfully.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. User hit the add event button.
+                <br>2. System prompts the window for user to enetr information. 
+                <br>3. User enter the title, date comment(optimal) and photograph(optimal) for that event
+                <br>4. User hit save to save the event.
+              </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">1. User didn't enter the title or date.
+                <br>1.1 System shows error and ask user to enter the title.
+                <br>2. Comment too long. 
+                <br>2.1 System prompts user to shorten reason.
+                <br>2.2 User complies.
+                <br>2. System returns to step 2.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -423,9 +422,9 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3">US 02.01.01
+                <br>US 02.02.01
+                <br>US 02.03.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
