@@ -536,7 +536,7 @@
   <tr>
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. User hit the Filter button.
-                <br>2. User select the condition.
+                <br>2. User select the condition(by types or comment).
                 <br>3. System will filt the list based on the condition user selected. 
                 <br>4. Display the filted list.
               </td>
