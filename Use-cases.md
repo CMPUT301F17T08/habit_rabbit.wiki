@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participant(Primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -157,7 +157,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participant(Primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -228,7 +228,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participant(Primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -298,7 +298,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participant(Primary)</td>
+    <td colspan="3">User(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -368,7 +368,7 @@
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3">Participant(Primary)</td>
+    <td colspan="3">User (Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
@@ -435,24 +435,25 @@
     <td colspan="3">
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-7</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>EditSelfProfile</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User (primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User makes changes to username and/or contact information</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User selects EditProfile</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -460,26 +461,19 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User information displayed.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. System displays ausername and contact information
+                <br>2. User selects Edit
+                <br>3. System prompts User for changes
+                <br>4. User enters changes to information and selects Save
+                <br>5. System returns to Step 1.</td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -487,8 +481,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
+    <td colspan="3">Username must be unique
   </tr>
   <tr>
     <td><b>Includes</b></td>
@@ -496,13 +489,12 @@
   </tr>
   <tr>
     <td><b>Extends</b></td>
-    <td colspan="3">
+    <td colspan="3"> 
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3">US 03.01.01
+                
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -513,7 +505,8 @@
     <td colspan="3">
   </tr>
 </table>
-<table>
+
+</table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-8</td>
@@ -591,6 +584,8 @@
     <td colspan="3">
   </tr>
 </table>
+
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
