@@ -258,7 +258,7 @@
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
+    <td colspan="3"> 
 
   </tr>
   <tr>
@@ -296,21 +296,21 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-4</td>
+    <td>UC-5</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ViewTodayToDoList</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Participant(Primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User see his today Todo list successfully. </td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Uer open the app and the first page successfully loaded. </td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -318,26 +318,18 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Display the Today todo list.</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. User open the app.
+                <br>2. System prompts the todo list.
+              </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
-    <td colspan="3">1.  
-                <br>2. 
-                <br>3.   
-                <br>4. 
-                <br>5. 
-                <br>6.
+    <td colspan="3">1.  User didn't enter any data before, no today todo list to show.
+
   </tr>
   <tr>
     <td><b>Qualities</b></td>
@@ -359,7 +351,7 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">
-                <br>
+                <br> US 01.07.01
                 <br>
   </tr>
   <tr>
