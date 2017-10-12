@@ -1,4 +1,3 @@
-#[Use Cases in Excel](https://docs.google.com/spreadsheets/d/1L2JlRF1Qyvrmm8HWkg4bHe_2bhgwXAl546AeLaOwieU/edit#gid=1549898800)
 
 <table>
   <tr>
