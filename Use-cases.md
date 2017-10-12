@@ -401,7 +401,7 @@
                 <br>2. Comment too long. 
                 <br>2.1 System prompts user to shorten reason.
                 <br>2.2 User complies.
-                <br>2. System returns to step 2.
+                <br>2.3 System returns to step 2.
   </tr>
   <tr>
     <td><b>Qualities</b></td>
