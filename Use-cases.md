@@ -438,7 +438,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-7</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
