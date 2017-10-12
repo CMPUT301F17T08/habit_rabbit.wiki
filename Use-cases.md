@@ -646,24 +646,25 @@
     <td colspan="3">Notification bar may be extra work. Consider notifications in-app
   </tr>
 </table>
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-10</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ViewList</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User (primary)</td>
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User view as a list the habit statuses of the participants he is following, ordered by participant identifier then habit title</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User get into the page of the person he granted to follow and see the list successfully</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -671,17 +672,13 @@
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Display the list of habit status</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2. 
-                <br>3. 
-                <br>4. 
-                <br>5. 
-                <br>6. 
-                <br>7. </td>
+    <td colspan="3">1. User select the person
+                <br>2. System displays list of habit
+                 </td>
   </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -698,7 +695,7 @@
   </tr>
   <tr>
     <td><b>Constraints</b></td>
-    <td colspan="3">
+    <td colspan="3">Viewable offline
                 <br>
   </tr>
   <tr>
@@ -711,9 +708,8 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3">
-                <br>
-                <br>
+    <td colspan="3">US 05.03.01 
+
   </tr>
   <tr>
     <td><b>Notes</b></td>
