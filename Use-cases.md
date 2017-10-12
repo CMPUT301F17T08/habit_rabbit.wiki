@@ -516,7 +516,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-8</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -672,7 +672,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-9</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
@@ -750,7 +750,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-</td>
+    <td>UC-10</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
