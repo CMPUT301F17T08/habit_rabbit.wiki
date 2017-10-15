@@ -12,5 +12,5 @@
 ## Verbs:
 - Follow: A participant can follow another participant if they are granted permission by that participant they chose to follow
 - Browse: A participant can browse their habit history, filtered as they specified
-- moree...
+
 
