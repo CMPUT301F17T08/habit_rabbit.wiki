@@ -1157,7 +1157,7 @@
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3"> US 
+    <td colspan="3">
 
   </tr>
   <tr>
