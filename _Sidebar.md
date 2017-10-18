@@ -1,6 +1,6 @@
 * Meetings
-    * [2017.10.10 Meeting 1](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Meeting%231)
-    * [2017.10.20 Meeting 2](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Meeting%232)
+    * [2017.10.10 Meeting#1](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Meeting%231)
+    * [2017.10.20 Meeting#2](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Meeting%232)
 
  * Feedback address history 
  	* [Project2 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project2-Feedback)
