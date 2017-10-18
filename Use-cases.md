@@ -1022,7 +1022,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-14</td>
+    <td>UC-15</td>
     <td><b>Use Case name</b></td>
     <td>ViewMap</td>
   </tr>
@@ -1101,7 +1101,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-15</td>
+    <td>UC-16</td>
     <td><b>Use Case name</b></td>
     <td>WowFactor</td>
   </tr>
