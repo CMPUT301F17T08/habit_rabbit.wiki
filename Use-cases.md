@@ -4,7 +4,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-1</td>
     <td><b>Use Case name</b></td>
-    <td>ParticipantAddNewHabits</td>
+    <td>AddNewHabits</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -16,7 +16,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the add button </td>
+    <td colspan="3">User hit the button </td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -28,9 +28,9 @@
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. System prompts a new window after user hited the add button
+    <td colspan="3">1. System prompts a new window after user hited the button
                 <br>2. User add the habit, title, reason, and date to start 
-                <br>3. User hit the save button after finish editing
+                <br>3. User hit the button after finish editing
                 <br>4. The system save the new habit.  </td>
   </tr>
   <tr>
@@ -82,7 +82,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-2</td>
     <td><b>Use Case name</b></td>
-    <td>ParticipantViewAHabit</td>
+    <td>ViewAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -94,7 +94,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit View button</td>
+    <td colspan="3">User hit button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -153,7 +153,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-3</td>
     <td><b>Use Case name</b></td>
-    <td>ParticipantEditAHabit</td>
+    <td>EditAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -165,7 +165,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the edit button</td>
+    <td colspan="3">User hit the button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -227,7 +227,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-4</td>
     <td><b>Use Case name</b></td>
-    <td>ParticipantDeleteAHabit</td>
+    <td>DeleteAHabit</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -239,7 +239,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the delete button</td>
+    <td colspan="3">User hit the button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -272,7 +272,7 @@
   </tr>
   <tr>
     <td><b>Includes</b></td>
-    <td colspan="3">UC-2 ParticipantViewAHabit
+    <td colspan="3">UC-2
   </tr>
   <tr>
     <td><b>Extends</b></td>
@@ -380,7 +380,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the add habit event button</td>
+    <td colspan="3">User hit the button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -392,7 +392,7 @@
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. User hit the add event button
+    <td colspan="3">1. User hit the button
                 <br>2. System prompts the window for user to enetr information
                 <br>3. User enter the title, date comment(optimal), attach a loaction information(optimal) and photograph(optimal) for that event
                 <br>4. User hit save to save the event
@@ -534,7 +534,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the Filter button</td>
+    <td colspan="3">User hit the button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
@@ -546,7 +546,7 @@
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. User hit the Filter button
+    <td colspan="3">1. User hit the button
                 <br>2. User select the condition(by types or comment or location)
                 <br>3. System will filt the list based on the condition user selected
                 <br>4. Display the filtered list
@@ -743,7 +743,7 @@
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">User hit the highlight button</td>
+    <td colspan="3">User hit the button</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
