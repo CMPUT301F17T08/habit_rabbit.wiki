@@ -801,3 +801,78 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td><b>Use Case ID</b></td>
+    <td>UC-12</td>
+    <td><b>Use Case name</b></td>
+    <td>ShowSchedual</td>
+  </tr>
+  <tr>
+    <td><b>Participating Actors</b></td>
+    <td colspan="3">User (Primary)</td>
+  </tr>
+  <tr>
+    <td><b>Goal</b></td>
+    <td colspan="3">Show the habit plan for what days of the week it should regularly occur.</td>
+  </tr>
+  <tr>
+    <td><b>Trigger</b></td>
+    <td colspan="3">User slected to show the plan </td>
+  </tr>
+  <tr>
+    <td><b>Precondition</b></td>
+    <td colspan="3">User already have the detailed habit and plan</td>
+  </tr>
+  <tr>
+    <td><b>Postcondition</b></td>
+    <td colspan="3">Show the plan</td>
+  </tr>
+  <tr>
+    <td><b>Basic Flow</b></td>
+    <td colspan="3">1. User select the plan 
+                <br>2. System set up in add a habit or edit habit
+                <br>3. System show up on schedule 
+         
+                 </td>
+  </tr>
+  <tr>
+    <td><b>Exceptions</b></td>
+    <td colspan="3">
+                
+  </tr>
+  <tr>
+    <td><b>Qualities</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Constraints</b></td>
+    <td colspan="3">
+                <br>
+  </tr>
+  <tr>
+    <td><b>Includes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Extends</b></td>
+    <td colspan="3">UC-1
+    				<br> UC-2
+    				<br> UC-3
+
+  </tr>
+  <tr>
+    <td><b>Related Artifacts</b></td>
+    <td colspan="3"> US 01.02.01
+
+  </tr>
+  <tr>
+    <td><b>Notes</b></td>
+    <td colspan="3">
+  </tr>
+  <tr>
+    <td><b>Open Issues</b></td>
+    <td colspan="3">
+  </tr>
+</table>
+
