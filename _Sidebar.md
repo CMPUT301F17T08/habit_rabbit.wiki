@@ -8,5 +8,8 @@ Project Part 2
 * [User Storyboard](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Storyboard)
 * [Glossary](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Glossary)
 * [Release Plan](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Release-Plan)
+End of project 2
+
+Project Part 3
 * [UML](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/UML-Diagram)
 * [Test Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Test-Cases)
