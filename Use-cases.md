@@ -1095,84 +1095,13 @@
 
 
 
+
+
+
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
     <td>UC-15</td>
-    <td><b>Use Case name</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><b>Participating Actors</b></td>
-    <td colspan="3">User (Primary)</td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Trigger</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Precondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
-  </tr>
-  <tr>
-    <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2.  
-                <br>3. 
-           </tr>
-  <tr>
-    <td><b>Exceptions</b></td>
-    <td colspan="3">
-                
-  </tr>
-  <tr>
-    <td><b>Qualities</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Constraints</b></td>
-    <td colspan="3">
-                <br>
-  </tr>
-  <tr>
-    <td><b>Includes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Extends</b></td>
-    <td colspan="3">
-
-
-  </tr>
-  <tr>
-    <td><b>Related Artifacts</b></td>
-    <td colspan="3"> US 
-
-  </tr>
-  <tr>
-    <td><b>Notes</b></td>
-    <td colspan="3">
-  </tr>
-  <tr>
-    <td><b>Open Issues</b></td>
-    <td colspan="3">
-  </tr>
-</table>
-
-
-
-<table>
-  <tr>
-    <td><b>Use Case ID</b></td>
-    <td>UC-16</td>
     <td><b>Use Case name</b></td>
     <td>WowFactor</td>
   </tr>
