@@ -833,9 +833,7 @@
     <td colspan="3">1. User select the plan 
                 <br>2. System set up in add a habit or edit habit
                 <br>3. System show up on schedule 
-         
-                 </td>
-  </tr>
+           </tr>
   <tr>
     <td><b>Exceptions</b></td>
     <td colspan="3">
