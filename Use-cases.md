@@ -1172,9 +1172,9 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-16</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>WowFactor</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -1182,25 +1182,25 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">To nitify user when the goal is done</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habot goal is done</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User has a todo goal in his plan</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The goal is done</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2.  
-                <br>3. 
+    <td colspan="3">1. User starts working on the goal
+                <br>2. System detected user is working on the specific goal
+                <br>3. When it's done, show the "Wow" factor
            </tr>
   <tr>
     <td><b>Exceptions</b></td>
