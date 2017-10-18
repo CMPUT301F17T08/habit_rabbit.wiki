@@ -3,7 +3,7 @@
     * [2017.10.20 Meeting 2](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Meeting%232)
 
  * Feedback
- 	* [Project2 Feedback]()
+ 	* [Project2 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project2-Feedback)
 
 Project Part 2
 * [Use Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Use-cases)
