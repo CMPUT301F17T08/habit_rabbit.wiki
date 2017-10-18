@@ -394,7 +394,7 @@
     <td><b>Basic Flow</b></td>
     <td colspan="3">1. User hit the add event button
                 <br>2. System prompts the window for user to enetr information
-                <br>3. User enter the title, date comment(optimal) and photograph(optimal) for that event
+                <br>3. User enter the title, date comment(optimal), attach a loaction information(optimal) and photograph(optimal) for that event
                 <br>4. User hit save to save the event
               </td>
   </tr>
@@ -577,7 +577,6 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3"> US 04.02.01
                 <br> US 04.03.01
-                <br> US 06.02.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -716,7 +715,6 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 05.03.01 
-                <br>US 06.03.01 
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -1024,9 +1022,9 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-14</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ViewMap</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -1034,25 +1032,25 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">To view locations of a habit</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User selects view map (from sorted history or from the follwer)</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">The habit has the location information </td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">Display the map</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2.  
-                <br>3. 
+    <td colspan="3">1. User select the habit which he wants to see the loaction 
+                <br>2. System gather the location information
+                <br>3. System display the gatered information on map
            </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -1074,13 +1072,15 @@
   </tr>
   <tr>
     <td><b>Extends</b></td>
-    <td colspan="3">
+    <td colspan="3"> UC-8
+    				<br>UC-10
 
 
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3"> US 
+    <td colspan="3"> US 06.02.01
+					<br>US 06.03.01
 
   </tr>
   <tr>
@@ -1098,7 +1098,7 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-15</td>
     <td><b>Use Case name</b></td>
     <td></td>
   </tr>
