@@ -281,7 +281,7 @@
   <tr>
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.05.01 
-                <br>US 01.06.01 
+                <br>US 02.06.01 
                 <br>US 07.01.01
   </tr>
   <tr>
