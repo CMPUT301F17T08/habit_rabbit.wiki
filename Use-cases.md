@@ -136,7 +136,7 @@
     <td><b>Related Artifacts</b></td>
     <td colspan="3">US 01.03.01
                 <br>US 02.04.01
-                <br>US 04.01.01
+              
   </tr>
   <tr>
     <td><b>Notes</b></td>
@@ -951,9 +951,9 @@
 <table>
   <tr>
     <td><b>Use Case ID</b></td>
-    <td>UC-1</td>
+    <td>UC-14</td>
     <td><b>Use Case name</b></td>
-    <td></td>
+    <td>ViewSortedList</td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
@@ -961,25 +961,25 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">System successfully display the sorted habit list </td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User select to show the sorted habit list </td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">User has an associated account with number of habits</td>
   </tr>
   <tr>
     <td><b>Postcondition</b></td>
-    <td colspan="3"></td>
+    <td colspan="3">A sorted habit history list will display</td>
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. 
-                <br>2.  
-                <br>3. 
+    <td colspan="3">1. User select to show the list 
+                <br>2. System sort the list by history 
+                <br>3. System show the sorted list 
            </tr>
   <tr>
     <td><b>Exceptions</b></td>
@@ -1001,14 +1001,13 @@
   </tr>
   <tr>
     <td><b>Extends</b></td>
-    <td colspan="3">
+    <td colspan="3"> UC-2
 
 
   </tr>
   <tr>
     <td><b>Related Artifacts</b></td>
-    <td colspan="3"> US 
-
+    <td colspan="3"> US 04.01.01
   </tr>
   <tr>
     <td><b>Notes</b></td>
