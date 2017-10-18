@@ -12,3 +12,9 @@ Project Part 2
 Project Part 3
 * [UML](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/UML-Diagram)
 * [Test Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Test-Cases)
+
+Project Part 4
+* Coming soon
+
+Project Part 5
+* Coming soon
