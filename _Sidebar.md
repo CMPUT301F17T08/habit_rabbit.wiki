@@ -4,6 +4,9 @@
 
  * Feedback
  	* [Project2 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project2-Feedback)
+ 	* [Project3 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project3-Feedback)
+  	* [Project4 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project4-Feedback)
+   	* [Project5 Feedback](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Project5-Feedback)
 
 Project Part 2
 * [Use Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Use-cases)
