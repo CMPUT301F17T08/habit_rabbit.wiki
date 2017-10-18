@@ -4,7 +4,7 @@
     <td><b>Use Case ID</b></td>
     <td>UC-1</td>
     <td><b>Use Case name</b></td>
-    <td>AddNewHabits</td>
+    <td>AddNewHabits </td>
   </tr>
   <tr>
     <td><b>Participating Actors</b></td>
