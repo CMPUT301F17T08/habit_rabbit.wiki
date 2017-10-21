@@ -1,7 +1,7 @@
 # Language:
 
 ## Nouns:
-
+- User: a individual who uses the app to create habits and uses it to keep track of stuff in their daily life.
 - Participant: a user who intends to create a habit and see all its details.
 - Habit: a habit is a entry that contains a name, reason , date, type and optionally a location can be attached.
 - Geo locations: the location of the habit created by the participant.

@@ -91,7 +91,7 @@
   <tr>
     <td><b>Goal</b></td>
     <td colspan="3">User successfully view the habit he selected</td>
-  </tr>
+  </tr>seneshan
   <tr>
     <td><b>Trigger</b></td>
     <td colspan="3">User hit button</td>
@@ -1048,7 +1048,7 @@
   </tr>
   <tr>
     <td><b>Basic Flow</b></td>
-    <td colspan="3">1. User select the habit which he wants to see the loaction 
+    <td colspan="3">1. User select the habit which he wants to see the location 
                 <br>2. System gather the location information
                 <br>3. System display the gatered information on map
            </tr>
@@ -1111,11 +1111,11 @@
   </tr>
   <tr>
     <td><b>Goal</b></td>
-    <td colspan="3">To nitify user when the goal is done</td>
+    <td colspan="3">To notify user when the goal is done</td>
   </tr>
   <tr>
     <td><b>Trigger</b></td>
-    <td colspan="3">The habot goal is done</td>
+    <td colspan="3">The habit goal is done</td>
   </tr>
   <tr>
     <td><b>Precondition</b></td>

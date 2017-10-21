@@ -1,9 +1,11 @@
 > Storyboard is at the bottom of this file
 
 #### Login Page
-![login page](https://user-images.githubusercontent.com/4590693/31528866-fe18dfd8-af92-11e7-8300-156c0d9b8976.png)
+![login page](https://user-images.githubusercontent.com/4590693/31855307-ef3e0130-b665-11e7-935d-6b66bfa31fc6.png)
+
 #### Signup Page
-![signup](https://user-images.githubusercontent.com/4590693/31528875-0ae5cf8c-af93-11e7-9477-b34c8a494817.png)
+![signup](https://user-images.githubusercontent.com/4590693/31855310-f9cfda9c-b665-11e7-8181-ab2a8a706a51.png)
+
 #### Main Page
 - shows the habits that need to be completed today
 
@@ -12,6 +14,7 @@
 - when "Done" is pressed, the user is prompted to enter additional information, which is then added to the even history
 
 ![add habit event to history](https://user-images.githubusercontent.com/4590693/31528902-1ca586ea-af93-11e7-935e-76480b2cfd5f.png)
+
 #### Main Menu
 ![menu](https://user-images.githubusercontent.com/4590693/31528929-3ae22e2e-af93-11e7-97d6-926cd806f883.png)
 #### Activity Feed
@@ -25,22 +28,35 @@
 #### Friends List
 - shows who the user is following, and who the user is being followed by
 
-![friends list](https://user-images.githubusercontent.com/4590693/31528949-5449efaa-af93-11e7-9424-db43da4adf72.png)
+![friends list](https://user-images.githubusercontent.com/4590693/31855318-1c87b9d8-b666-11e7-906f-8eb30383049b.png)
+
+#### View Friend's Habits and Last Habit Event
+![follower s habits](https://user-images.githubusercontent.com/4590693/31855316-1c664050-b666-11e7-80ca-d5f31b915496.png)
+
+![friend last habit](https://user-images.githubusercontent.com/4590693/31855317-1c76567a-b666-11e7-8839-5ae5f618eea3.png)
+
 #### Follow User 
 - allows the user to follow another user by entering their username
 
 ![follow user](https://user-images.githubusercontent.com/4590693/31528951-579b3db2-af93-11e7-9964-89aef0e91288.png)
+
 #### My Habits 
 - shows the user's habits
 
 ![my habits](https://user-images.githubusercontent.com/4590693/31528957-5d4d2298-af93-11e7-86f0-3785dc450aa6.png)
+
+#### Add New Habit
+![add habit](https://user-images.githubusercontent.com/4590693/31855364-caaabbc8-b666-11e7-903f-f72a5f078ee8.png)
+![verification](https://user-images.githubusercontent.com/4590693/31855351-82e5587a-b666-11e7-8b5a-c40f1b6a72fa.png)
+
 #### Habit Statistics
 - when a habit is clicked, the habit statistics are shown
 - streak is the number of consecutive days the habit has been marked done
 - completed is the percentage of all days that have been marked done out of all days
 - average time is the average time of day the habit has been marked done
 
-![statistics](https://user-images.githubusercontent.com/4590693/31528968-6a27c1da-af93-11e7-9b79-e1b6d64dc483.png)
+![statistics](https://user-images.githubusercontent.com/4590693/31855337-5d239ffc-b666-11e7-98e3-2d33956a0d74.png)
+
 #### Edit Habit
 ![edit habit](https://user-images.githubusercontent.com/4590693/31528977-82da3ef6-af93-11e7-81c6-619d4da10c85.png)
 #### Habit Event History
@@ -48,7 +64,7 @@
 #### Edit Habit Event
 - when a habit event is clicked, the values can be modified
 
-![edit habit event](https://user-images.githubusercontent.com/4590693/31528987-910b5ac8-af93-11e7-9738-d2b692991da7.png)
+![edit habit event](https://user-images.githubusercontent.com/4590693/31855340-66050ad4-b666-11e7-851a-fe2df1a8fb67.png)
 #### Filtering
 - the habit events can be filtered by a keyword or by the name of the habit
 
@@ -64,9 +80,7 @@
 
 # Storyboard
 > PDF Link: https://drive.google.com/a/ualberta.ca/file/d/0B-cFCxJCqDNTUE03a2lweWlwMlE/view?usp=sharing
-![storyboard](https://user-images.githubusercontent.com/4590693/31529005-b2058b68-af93-11e7-9ae1-bf62ddcd4622.png)
-
-
+![storyboard](https://user-images.githubusercontent.com/4590693/31855344-72bed48a-b666-11e7-9eed-d59016a38a3b.png)
 
 
 
