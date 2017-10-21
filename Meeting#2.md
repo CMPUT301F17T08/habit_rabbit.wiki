@@ -1,4 +1,4 @@
-# 10.20.2017 1st Group Meeting
+# 10.20.2017 2nd Group Meeting
 ## Meeting Details: 
 
 1. Discuss the project requirements
