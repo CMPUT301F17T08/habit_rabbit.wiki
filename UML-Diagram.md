@@ -1,10 +1,9 @@
 
 
-*11/01/2017 Update by Micah Seneshen
+11/01/2017 Update by Micah Seneshen
 
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v2.png)
 
-*11/07/2017 Update by Zhipeng Chang, User class update 
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit_1107update.png)
 =======
 Old revisions:
