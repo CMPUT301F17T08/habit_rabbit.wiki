@@ -10,7 +10,7 @@
 
 Project Part 2
 * [Use Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Use-cases)
-* [User Stores](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/User-stories)
+* [User Stories](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/User-stories)
 * [User Storyboard](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Storyboard)
 * [Glossary](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Glossary)
 * [Release Plan](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Release-Plan)
