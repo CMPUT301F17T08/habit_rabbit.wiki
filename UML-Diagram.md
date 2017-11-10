@@ -1,12 +1,14 @@
+11/10/2017 Addressed the project3 feedback by Zhipeng Chang 
+![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_Feedback3.png)
 
+11/07/2017 Update by Zhipeng Chang, User_class
+
+![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit_1107update.png)
 
 11/01/2017 Update by Micah Seneshen
 
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v2.png)
-11/07/2017 Update by Zhipeng Chang, User_class
 
-![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit_1107update.png)
-=======
 Old revisions:
-- [Revision 1](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v1.png)
->>>>>>> 4b3beb85b8bcf972b9bd9065b17a6e729b8134a8
+![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v1.png)
+
