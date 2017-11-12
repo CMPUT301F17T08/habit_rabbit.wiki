@@ -20,7 +20,7 @@ Project Part 3
 * [Test Cases](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Test-Cases)
 
 Project Part 4
-* Coming soon
+* [Reuse](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Reuse)
 
 Project Part 5
 * Coming soon
