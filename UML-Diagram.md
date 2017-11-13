@@ -1,3 +1,6 @@
+11/13/2017 Update the UML for project4 by Zhipeng Chang 
+![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_Project4.png)
+
 11/10/2017 Addressed the project3 feedback by Zhipeng Chang 
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_Feedback3.png)
 
@@ -9,6 +12,6 @@
 
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v2.png)
 
-Old revisions:
+Project 3 version:
 ![](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/images/UML_HabitRabbit.v1.png)
 
