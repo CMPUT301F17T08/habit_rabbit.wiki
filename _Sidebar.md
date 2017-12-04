@@ -23,4 +23,4 @@ Project Part 4
 * [Reuse](https://github.com/CMPUT301F17T08/habit_rabbit/wiki/Reuse)
 
 Project Part 5
-* [Demo Video] (https://github.com/CMPUT301F17T08/habit_rabbit/wiki#demo-video)
+* [Demo Video](https://github.com/CMPUT301F17T08/habit_rabbit/wiki#demo-video)
